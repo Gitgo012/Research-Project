@@ -33,20 +33,20 @@ Our proposed pipeline consists of the following steps:
 
 ### Model Architecture
 
-![Autoencoder Model Structure](images/Autoencoder%20model%20structure.png)
+![Autoencoder Model Structure](images/NAS%20QAT%20Autoencoder%20structure.png)
 
 _Final optimized autoencoder architecture for ECG5000 dataset_
 
 ### Results Comparison
 
-![Comparison with Paper Approach](images/Comparision%20between%20our%20approach%20and%20paper%20approach.png)
+![Comparison with Paper Approach](images/NAS%20QAT%20Comparision%20between%20paper%20result%20and%20our%20approach.png)
 
 _Performance comparison between our optimized approach and the original paper's method_
 
 ### Test Results
 
-![Test Sample Actual Output](images/Test%20sample%20actual%20output.png)
-![Test Sample Model Prediction](images/Test%20sample%20model's%20prediction.png)
+![Test Sample Actual Output](images/NAS%20QAT%20Autoencoder%20test%20result%20actual%20result.png)
+![Test Sample Model Prediction](images/NAS%20QAT%20Autoencoder%20test%20result%20predicted%20result.png)
 
 _Model performance on test samples showing actual vs. predicted outputs_
 
@@ -59,7 +59,7 @@ A basic flex-punch classification model for the Arduino Nano 33 BLE Sense Rev 2:
 - **`IMU_Classifier.ino`**: Main Arduino sketch
 - **`model.h`**: Trained model weights and architecture
 
-![IMU Classifier Serial Monitor](images/IMU%20classifier%20arduino%20serial%20monitor.png)
+![IMU Classifier Serial Monitor](images/Arduino%20IMU%20Classifier%20result.png)
 
 _Serial monitor output showing IMU classification results_
 
