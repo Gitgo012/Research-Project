@@ -8,7 +8,7 @@ The main goal of this research is to develop a general pipeline for deploying de
 
 ## Main Research: NAS QAT Autoencoder on ECG 5000
 
-This project performs **anomaly detection on the ECG5000 dataset** using an autoencoder approach. The research is based on the paper: [Anomaly Detection in ECG Signals Using Autoencoder](https://ieeexplore.ieee.org/document/9854248).
+This project performs **anomaly detection on the ECG5000 dataset** using an autoencoder approach. The research is based on the paper: [Embedded Machine Learning: Towards a Low-Cost Intelligent IoT edge](https://ieeexplore.ieee.org/document/9854248).
 
 ### Pipeline Overview
 
@@ -117,7 +117,7 @@ This project is for research purposes. Please cite appropriately if using this w
 
 ## References
 
-1. [Anomaly Detection in ECG Signals Using Autoencoder](https://ieeexplore.ieee.org/document/9854248) - IEEE paper that served as the foundation for this research
+1. [Embedded Machine Learning: Towards a Low-Cost Intelligent IoT edge](https://ieeexplore.ieee.org/document/9854248) - IEEE paper that served as the foundation for this research
 
 
 ## License
